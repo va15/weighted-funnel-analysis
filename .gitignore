@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.egg-info/
+dist/
+build/
+outputs/figures/*.png
+data/raw/
+NUL
+.claude/
